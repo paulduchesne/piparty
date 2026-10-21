@@ -1,14 +1,14 @@
-# piparty
+# PiParty
 
-A duo [raspberry pi](https://www.raspberrypi.org/) performance by Paul Heslin and Charles Martin. Two tiny computers, no screens, one feedback loop. Hopefully nothing crashes. Every Wednesday Paul and Charles grab lunch and say "Hey, we should do a raspberry pi performance somtime." Well now it's on.
+A duo [Raspberry Pi](https://www.raspberrypi.org/) performance by Paul Duchesne and Charles Martin. Two tiny computers, no screens, one feedback loop. Hopefully nothing crashes. Every Wednesday Paul and Charles grab lunch and say "Hey, we should do a raspberry pi performance sometime." Well now it's on.
 
-## Paul "5 pi" Heslin
+## Paul "500 pi" Duchesne
 
-Paul Heslin is an Canberra-based producer/composer/whatever. http://pxxlhxslxn.com/
+Paul Duchesne is an Canberra-based producer/composer/whatever. https://paulduchesne.io/
 
 ## Charles Martin
 
-Charles Martin is a Canberra-based percussionist/hacker/researcher. http://charlesmartin.com.au
+Charles Martin is a Canberra-based percussionist/hacker/researcher. https://charlesmartin.au/
 
 ## Tech Rider
 
