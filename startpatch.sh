@@ -1,2 +1,2 @@
 #!/bin/bash
-pd -alsa -audiodev 3 -mididev 1 -listdev -verbose /home/pi/piparty/main.pd 
+pd -alsa -audiodev 6 -mididev 2 -listdev -verbose ~/git/piparty/main.pd
